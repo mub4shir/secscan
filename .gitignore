@@ -1,0 +1,10 @@
+---
+
+## .gitignore (nice to have)
+
+```gitignore
+target/
+**/*.log
+.DS_Store
+notifier_config.yml
+.env
